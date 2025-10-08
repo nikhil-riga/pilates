@@ -1,0 +1,23 @@
+# IMPORTANT: Config file with API key
+pilates_yoga_config.py
+
+# Large output files
+results/*.html
+results/*_edited.csv
+
+# Keep the original scraped CSVs
+!results/pilates_locations.csv
+!results/yoga_locations.csv
+!results/pilates_yoga_all_locations.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# OS
+.DS_Store
+*.swp
+*.code-workspace
