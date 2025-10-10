@@ -2,7 +2,7 @@
 pilates_yoga_config.py
 
 # Large output files
-results/*.html
+# results/*.html  # Commented out to allow HTML map upload
 results/*_edited.csv
 
 # Keep the original scraped CSVs
